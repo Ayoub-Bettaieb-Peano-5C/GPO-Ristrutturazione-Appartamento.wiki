@@ -1,0 +1,74 @@
+**Ristrutturazione Appartamento**
+
+Questo appartamento l'ho ottenuto grazie ai risparmi che ho messo da parte negli anni e anche grazie all'aiuto dei miei genitori. L'appartamento non è un granchè e per questo avvierò il mio primo Project Charter per cercare di migliorarlo.
+
+
+**Template**: 
+1. Breve descrizione dell'idea;
+
+_L'appartamento è sprovvisto di un bagno dalle giuste dimensioni, quindi una ristrutturazione del bagno, pareti dipinti di giallo scuro e trasferimento di mobili;_
+
+***
+
+
+2. Risultati attesi;
+
+* _Trasferimento dei mobili_;
+* _Pareti dipinte_;
+* _Bagno ristrutturato_;
+
+***
+
+3. Obiettivi;
+
+* _Le pareti devono essere dipinti di giallo_;
+* _Il bagno deve essere allargato_;
+* _Budget totale : 1250€_;
+* _Tempi di lavoro rispettati_;
+
+***
+
+4. Stakeholders;
+
+* _Io (+Genitori)_;
+* _Amministratore del condominio(Permessi)_;
+* _Architetto_;
+* _Vicini_;
+* _Lavoratori_;
+
+***
+
+5. Ambito del progetto;
+
+* _Planimetria bagno_;
+* _Scelta dei mobili per l'appartamento_;
+* _Finanziamento(Genitori+Io)_;
+* _Tempo_;
+* _Vernice per la pittura dei muri_;
+
+***
+6. Analisi dei Rischi;
+* _Il progetto che voglio avviare non sia a norma_;
+* _Incidenti sul lavoro_;
+* _Incidenti durante il trasferimento dei mobili_;
+* _Permessi che vengono negati_;
+
+***
+7. Piano logico-temporale;
+
+_Il progetto nel suo completo deve durare fino ad un massimo di 2 settimane_;
+
+***
+
+
+8. Piano dei costi
+
+* _Costo ristrutturazione bagno_;
+* _Costo vernice_;
+* _Costo lavoratori_;
+
+***
+
+
+9. Procedure di verifica dell'avanzamento lavori e di comunicazione;
+
