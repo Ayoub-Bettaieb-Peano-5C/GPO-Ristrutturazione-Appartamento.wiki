@@ -39,12 +39,8 @@ _L'appartamento è sprovvisto di un bagno dalle giuste dimensioni, quindi una ri
 ***
 
 5. Ambito del progetto;
+![Ambito Progetto](https://user-images.githubusercontent.com/56298448/67747668-8dbba980-fa29-11e9-861c-289ddf1211c7.PNG)
 
-* _Planimetria bagno_;
-* _Scelta dei mobili per l'appartamento_;
-* _Finanziamento(Genitori+Io)_;
-* _Tempo_;
-* _Vernice per la pittura dei muri_;
 
 ***
 6. Analisi dei Rischi;
@@ -56,7 +52,7 @@ _L'appartamento è sprovvisto di un bagno dalle giuste dimensioni, quindi una ri
 ***
 7. Piano logico-temporale;
 
-_Il progetto nel suo completo deve durare fino ad un massimo di 2 settimane_;
+
 
 ***
 
