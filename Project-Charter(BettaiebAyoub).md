@@ -52,7 +52,7 @@ _L'appartamento è sprovvisto di un bagno dalle giuste dimensioni, quindi una ri
 ***
 7. Piano logico-temporale;
 
-
+![](https://github.com/Ayoub-Bettaieb-Peano-5C/GPO-Ristrutturazione-Appartamento/blob/master/Untitled%20timeline.png)
 
 ***
 
