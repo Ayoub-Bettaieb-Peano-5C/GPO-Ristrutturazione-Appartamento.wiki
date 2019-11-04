@@ -67,4 +67,12 @@ _L'appartamento è sprovvisto di un bagno dalle giuste dimensioni, quindi una ri
 
 
 9. Procedure di verifica dell'avanzamento lavori e di comunicazione;
-
+* Proposta all'architetto;
+* Rilascio permessi condominio;
+* Inizio Lavori;
+* Installazione Lavandino;
+* Installazione Gabinetto;
+* Installazione Piastrelle;
+* Completamento Bagno;
+* Trasferimento mobili;
+* Pittura pareti;
