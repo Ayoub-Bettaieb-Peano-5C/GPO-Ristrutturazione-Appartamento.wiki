@@ -49,6 +49,8 @@ _L'appartamento è sprovvisto di un bagno dalle giuste dimensioni, quindi una ri
 * _Incidenti sul lavoro_;
 * _Incidenti durante il trasferimento dei mobili_;
 * _Permessi che vengono negati_;
+* _Il budget non ricopre la spesa_;
+* _Tempi di lavoro non rispettati_;
 
 ***
 7. Piano logico-temporale;
