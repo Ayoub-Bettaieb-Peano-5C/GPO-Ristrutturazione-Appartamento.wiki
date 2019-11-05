@@ -63,6 +63,7 @@ _L'appartamento è sprovvisto di un bagno dalle giuste dimensioni, quindi una ri
 8. **Piano dei costi**;
 
 * _Costo ristrutturazione bagno_;
+* _Costo fornitura per bagno_;
 * _Costo vernice_;
 * _Costo lavoratori_;
 
