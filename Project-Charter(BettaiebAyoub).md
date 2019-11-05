@@ -21,9 +21,9 @@ _L'appartamento è sprovvisto di un bagno dalle giuste dimensioni, quindi una ri
 
 3. Obiettivi;
 
-* _Le pareti devono essere dipinti di giallo_;
-* _Il bagno deve essere allargato_;
-* _Budget totale : 1250€_;
+* _Le pareti devono essere dipinti di giallo(scuro possibilmente)_;
+* _Il bagno deve essere allargato di 5 m^2 e devono essere installati: un nuovo lavandino, un nuovo gabinetto e inoltre nuove piastrelle in caso di ampliamento della stanza_;
+* _Budget totale : 2500€_;
 * _Tempi di lavoro rispettati_;
 
 ***
