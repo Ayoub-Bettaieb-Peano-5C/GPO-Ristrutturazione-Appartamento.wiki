@@ -64,6 +64,8 @@ _L'appartamento è sprovvisto di un bagno dalle giuste dimensioni, quindi una ri
 * _Costo vernice_;
 * _Costo lavoratori_;
 
+_I soldi che userò per pagare quello che ho precedentemente elencato dovrà essere sicuramente minore o uguale del totale del mio budget._
+
 ***
 
 
