@@ -4,14 +4,14 @@ Questo appartamento l'ho ottenuto grazie ai risparmi che ho messo da parte negli
 
 
 **Template**: 
-1. Breve descrizione dell'idea;
+1. **Breve descrizione dell'idea**;
 
 _L'appartamento è sprovvisto di un bagno dalle giuste dimensioni, quindi una ristrutturazione del bagno, pareti dipinti di giallo scuro e trasferimento di mobili;_
 
 ***
 
 
-2. Risultati attesi;
+2. **Risultati attesi**;
 
 * _Trasferimento dei mobili_;
 * _Pareti dipinte_;
@@ -19,7 +19,7 @@ _L'appartamento è sprovvisto di un bagno dalle giuste dimensioni, quindi una ri
 
 ***
 
-3. Obiettivi;
+3. **Obiettivi**;
 
 * _Le pareti devono essere dipinti di giallo(scuro possibilmente)_;
 * _Il bagno deve essere allargato di 5 m^2 e devono essere installati: un nuovo lavandino, un nuovo gabinetto e inoltre nuove piastrelle in caso di ampliamento della stanza_;
@@ -28,7 +28,7 @@ _L'appartamento è sprovvisto di un bagno dalle giuste dimensioni, quindi una ri
 
 ***
 
-4. Stakeholders;
+4. **Stakeholders**;
 
 * _Io (+Genitori)_;
 * _Project Manager(io)_;
@@ -39,12 +39,12 @@ _L'appartamento è sprovvisto di un bagno dalle giuste dimensioni, quindi una ri
 
 ***
 
-5. Ambito del progetto;
+5. **Ambito del progetto**;
 ![Ambito Progetto](https://user-images.githubusercontent.com/56298448/67747668-8dbba980-fa29-11e9-861c-289ddf1211c7.PNG)
 
 
 ***
-6. Analisi dei Rischi;
+6. **Analisi dei Rischi**;
 * _Il progetto che voglio avviare non sia a norma_;
 * _Incidenti sul lavoro_;
 * _Incidenti durante il trasferimento dei mobili_;
@@ -53,14 +53,14 @@ _L'appartamento è sprovvisto di un bagno dalle giuste dimensioni, quindi una ri
 * _Tempi di lavoro non rispettati_;
 
 ***
-7. Piano logico-temporale;
+7. **Piano logico-temporale**;
 
 ![](https://github.com/Ayoub-Bettaieb-Peano-5C/GPO-Ristrutturazione-Appartamento/blob/master/Untitled%20timeline.png)
 
 ***
 
 
-8. Piano dei costi
+8. **Piano dei costi**;
 
 * _Costo ristrutturazione bagno_;
 * _Costo vernice_;
@@ -71,7 +71,7 @@ _I soldi che userò per pagare quello che ho precedentemente elencato dovrà ess
 ***
 
 
-9. Procedure di verifica dell'avanzamento lavori e di comunicazione;
+9. **Procedure di verifica dell'avanzamento lavori e di comunicazione**;
 * Proposta all'architetto;
 * Rilascio permessi condominio;
 * Inizio Lavori;
