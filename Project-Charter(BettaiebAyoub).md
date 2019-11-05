@@ -31,6 +31,7 @@ _L'appartamento è sprovvisto di un bagno dalle giuste dimensioni, quindi una ri
 4. Stakeholders;
 
 * _Io (+Genitori)_;
+* _Project Manager(io)_;
 * _Amministratore del condominio(Permessi)_;
 * _Architetto_;
 * _Vicini_;
