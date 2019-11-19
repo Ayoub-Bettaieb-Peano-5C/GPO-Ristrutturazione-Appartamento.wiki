@@ -72,6 +72,7 @@ Visto che è un progetto non impiegherà moltissimo tempo i costi sono distribui
 * Costo piastrelle: 30 x 10 = 300€;
 * Costo mattoni: circa 100€; 
 * Costo lavoratori: Pagamento all'ora: 8€ per un totale di 2 lavoratori: 3584€;
+
 Totale:  4432€; Rientrano nel budget iniziale!
 
 
