@@ -23,14 +23,15 @@ _L'appartamento è sprovvisto di un bagno dalle giuste dimensioni, quindi una ri
 
 * _Le pareti devono essere dipinti di giallo(scuro possibilmente)_;
 * _Il bagno deve essere allargato di 5 m^2 e devono essere installati: un nuovo lavandino, un nuovo gabinetto e inoltre nuove piastrelle in caso di ampliamento della stanza_;
-* _Budget totale : 2500€_;
-* _Tempi di lavoro rispettati_;
+* _Budget totale : 5000€_;
+* _Il progetto deve durare entro un massimo di 5 settimane_
 
 ***
 
 4. **Stakeholders**;
 
 * _Io (+Genitori)_;
+* _Fornitore (Io)_;
 * _Project Manager(io)_;
 * _Amministratore del condominio(Permessi)_;
 * _Architetto_;
@@ -42,7 +43,7 @@ _L'appartamento è sprovvisto di un bagno dalle giuste dimensioni, quindi una ri
 5. **Ambito del progetto**;
 ![Ambito Progetto](https://user-images.githubusercontent.com/56298448/67747668-8dbba980-fa29-11e9-861c-289ddf1211c7.PNG)
 
-
+_I soldi che userò per pagare quello che ho precedentemente elencato dovrà essere sicuramente minore o uguale del totale del mio budget._
 ***
 6. **Analisi dei Rischi**;
 * _Il progetto che voglio avviare non sia a norma_;
@@ -62,12 +63,17 @@ _L'appartamento è sprovvisto di un bagno dalle giuste dimensioni, quindi una ri
 
 8. **Piano dei costi**;
 
-* _Costo ristrutturazione bagno_;
-* _Costo fornitura per bagno_;
-* _Costo vernice_;
-* _Costo lavoratori_;
+Visto che è un progetto non impiegherà moltissimo tempo i costi sono distribuiti in questo modo:
 
-_I soldi che userò per pagare quello che ho precedentemente elencato dovrà essere sicuramente minore o uguale del totale del mio budget._
+* Costo della planimetria dell'appartamento: 50€;
+* Costo del nuovo gabinetto: 100€
+* Costo del nuovo lavandino: 150€
+* Costo vernice: 40€;
+* Costo piastrelle: 30 x 10 = 300€;
+* Costo mattoni: circa 100€; 
+* Costo lavoratori: Pagamento all'ora: 8€ per un totale di 2 lavoratori: 3584€;
+Totale:  4432€; Rientrano nel budget iniziale!
+
 
 ***
 
