@@ -26,6 +26,8 @@ _L'appartamento è sprovvisto di un bagno dalle giuste dimensioni, quindi una ri
 * _Budget totale : 5000€_;
 * _Il progetto deve durare entro un massimo di 5 settimane_
 
+NB: _Per gli obiettivi è stato seguito il concetto di SMART_
+
 ***
 
 4. **Stakeholders**;
