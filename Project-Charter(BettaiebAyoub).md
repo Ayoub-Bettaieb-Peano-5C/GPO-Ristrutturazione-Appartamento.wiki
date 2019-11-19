@@ -32,7 +32,7 @@ NB: _Per gli obiettivi è stato seguito il concetto di SMART_
 
 4. **Stakeholders**;
 
-* _Io (+Genitori)_;
+* _Finanziatori Io (+Genitori)_;
 * _Fornitore (Io)_;
 * _Project Manager(io)_;
 * _Amministratore del condominio(Permessi)_;
